@@ -138,3 +138,42 @@ header{
         margin-bottom: 50px;
         
     }
+
+
+    /* *****lasr part**** */
+
+ .lastcontainer{
+    height:200px;
+    display :flex;
+
+ }
+  .lastbox{
+    background-color: #3882F6;
+    margin: 50px;
+    width: 1300px;
+    border-radius: 10px;
+    display:flex;
+    justify-content: center;
+    
+
+  }
+  .lastbox p{
+    font: white;
+  }
+  .button2{
+    border: 1px solid white;
+    border-radius: 10px;
+    /* padding:10px; */
+    height:40px;
+    margin-top: 30px;
+    color:white;
+  }
+
+  footer{
+    background-color: #1f2937;
+    height: 50px;
+    color:white;
+    display:flex;
+
+justify-content: center;
+}
